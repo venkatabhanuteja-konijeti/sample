@@ -1,3 +1,5 @@
 [user]
 	email = venkatabhanutejakonijeti@gmail.com
 	name = venkatabhanuteja-konijeti
+[credential]
+	helper = cache
